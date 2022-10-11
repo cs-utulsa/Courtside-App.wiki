@@ -28,12 +28,12 @@ Create an architecture diagram that explains at a high level how the system is t
 We will begin by brainstorming and cementing in our ideas for what we want out of our app and how we want to implement these ideas. After we do this, we will begin on how we want to organize our ideas and architecture in order to satisfy the needs of all of our team.
 
 ### Sprint Backlog: 
-Brainstorm ideas for architecture of Application — 15-30 minutes
-Brainstorm how we will implement these ideas — 15-30 minutes
-Organization and choosing roles for sprint — 15-30 minutes
-Create Figma of Application — 15-30 minutes
-Create Presentation for Architecture of Application — 30-45 minutes
-Create first Sprint Update Wiki for future sprint updates to be easier - 45-60 minutes
+* Brainstorm ideas for architecture of Application — 15-30 minutes
+* Brainstorm how we will implement these ideas — 15-30 minutes
+* Organization and choosing roles for sprint — 15-30 minutes
+* Create Figma of Application — 15-30 minutes
+* Create Presentation for Architecture of Application — 30-45 minutes
+* Create first Sprint Update Wiki for future sprint updates to be easier - 45-60 minutes
 
 
 ## Presentation
