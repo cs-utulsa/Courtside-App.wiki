@@ -1,4 +1,4 @@
-Team Members:
+## Team Members:
 * Rylee Buchert (CS)
 * Jacke AuBuchon
 * Benji Reithmeier
