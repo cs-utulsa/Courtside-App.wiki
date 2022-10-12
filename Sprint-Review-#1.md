@@ -71,5 +71,4 @@ We will begin by brainstorming and cementing in our ideas for what we want out o
 * Create first Sprint Update Wiki for future sprint updates to be easier - 45-60 minutes
 
 ## Presentation
-
-Add link to presentation here.
+https://docs.google.com/presentation/d/14vpZpe5kPpLF3RqpsXFYg7_W3mSXDhK_JorFTalK9Aw/edit?usp=sharing
