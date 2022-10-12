@@ -1,12 +1,12 @@
 ## Product Vision
 ### Overall Vision:
- The Sports App vision is to create a custom sports stat tracking app that shows a users’ favorite teams and players individual stats. The app would be available on both iPhone/apple products and android.  This app could provide useful insights into individual players and 
+ The Sports App vision is to create a custom sports stat tracking app that shows a users’ favorite teams and players individual stats. The app would be available on both iPhone/apple products and android.  This app would provide useful insights into individual players/teams, and show customized schedules which highlight each users content preferences. The central goal is creating a fully-customized fan experience which allows users to prioritize the players, teams, and stats most meaningful to them.
 
 ### Distinct qualities:
- A user would be able to add tracking for stat leaderboards, favorite teams, and players that they are interested in watching, having a seamless view of information that is of interest to the user.
+ A user would be able to add tracking for stat leaderboards, favorite teams, and players that they are interested in watching, having a seamless view of information that is of interest to the user. Existing sports apps are limited in terms of customization for individual players and stats, only containing features to follow their favorite teams. The addition of following players and customized leaderboards provides a distinctive service from other apps on the market.
 
 ## Hardware and Software
-Goal is an IOS app which is written in Swift. Will also require a database and back-end service to query. Scripts to scrape data from sports websites will be written in Python using the BeautifulSoup package. We will try to get access to the NBA API for easier data access. 
+ The goal is to write the application using react native which can then compile to both iOS and android devices. The data for the application will be scraped from Basketball-Reference utilizing Python and the BeautifulSoup package. We will create a database to keep track of user information/preferences along with a back-end written using the Flask interface to access the database and other files for data.
 
 ## Product Backlog
 * Database of favorite teams to follow
