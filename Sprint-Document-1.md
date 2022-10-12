@@ -24,7 +24,8 @@ The second main feature would be customized stat dashboards. Users will be able 
   - Which stats to include in their dashboard
 * Develop front-end display
   - Pages for selecting teams/players
-  - Schedule page which highlights selected items
+ - Schedule page which highlights selected items
+
 
 ## Sprint Goals and Backlog
 Create a well-detailed architecture and begin groundwork for a functional app. This will include a basic app design, framework for databases, and a basic idea of how the software will function.
