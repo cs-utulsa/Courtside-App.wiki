@@ -4,7 +4,7 @@
 
 The second main feature would be customized stat dashboards. Users will be able to select specific stats for each sport, and the app will display a dashboard containing the preferred information. The final product will include dashboards from all major American sports, showing specified leaderboards for each respective league. Users will also be able to see stats specific to individual teams and players by selecting them on the navigation page. The central goal is creating a fully-customized fan experience that allows users to prioritize the players, teams, and stats most meaningful to them.
 
-### Distinct qualities:
+### Distinct Qualities:
  A user would be able to add tracking for stat leaderboards, favorite teams, and players that they are interested in watching, having a seamless view of information that is of interest to the user. Existing sports apps are limited in terms of customization for individual players and stats, only containing features to follow their favorite teams. While some leagues have apps specific to their sports, no app exists which provides customization abilities across many major sports, especially to the degree of functionality that we are proposing for the application. The addition of following players and customized leaderboards provides a distinctive service from other apps on the market.
 
 ## Hardware and Software
@@ -71,3 +71,5 @@ We will begin by brainstorming and cementing in our ideas for what we want out o
 * Create first Sprint Update Wiki for future sprint updates to be easier - 45-60 minutes
 
 ## Presentation
+
+Add link to presentation here.
