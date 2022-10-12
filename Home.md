@@ -1,9 +1,5 @@
 Welcome to the Sports-App wiki!
 
-Team:
-* Rylee Buchert
-* Jacke AuBuchon
-* Benji Reithmeier
-* Kameron Eaton
-* Stephen Salah
-* Peng Geng
+Table of Contents:
+* The Team
+* Sprint Review #1
