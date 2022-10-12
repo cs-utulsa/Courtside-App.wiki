@@ -23,26 +23,30 @@ The second main feature would be customized stat dashboards. Users will be able 
   - We will scrape the data from the website with Python and the BeautifulSoup web scraping package
 
 ## Product Backlog
-* Create UML Diagram
-* Create architecture diagram
+* Create UML Diagram (2 hours)
+* Create architecture diagram (2 hours)
+* Create user stories (3 hours)
 * Scrape requisite information from Sports-Reference
-  - Rosters from each team, including information about the players
-  - The schedule for the upcoming season
-  - Current leaderboards for all statistics
-  - The injured list for each team
+  - Rosters from each team, including information about the players (1 hour)
+  - The schedule for the upcoming season (2 hours)
+  - Current leaderboards for all statistics (2 hours)
+  - The injured list for each team (1 hour)
 * Write backend API 
-  - Create Flask functionality for all the required API services
-  - Write SQL queries to pull data from the database
-  - Access flat files and send information to frontend
-* Create database to store user information
+  - Create Flask functionality for all the required API services (5 hours)
+  - Write SQL queries to pull data from the database (5 hours)
+  - Access flat files and send information to frontend (3 hours)
+* Create database to store user information (~10 hours)
   - Which teams each user is following
   - The individual players they wish to track
   - Which stats to include in their dashboard
 * Develop front-end display
-  - Pages for selecting teams/players
-  - Schedule page which highlights selected items
-  - Splash page for user leaderboard preferences
-  - Basic/customized dashboard for stats
+  - Pages for selecting teams/players (5 hours)
+  - Schedule page which highlights selected items (8 hours)
+  - Splash page for user leaderboard preferences (3 hours)
+  - Basic/customized dashboard for stats (10 hours)
+* Unit tests:
+  - Verify correct schedules (2 hours)
+  - Verify leaderboards and dashboard (2 hours)
 
 ## Sprint Goals and Backlog
 Our goal for the first spring is to create a general plan and lay the groundwork for a functional app. We will create a well-detailed architecture that includes the services/software we plan to use and the interaction between the frontend, backend, and databases. This will also include a basic app design, framework for the user database, and a basic idea of how the software will function. This will provide us a good starting point for writing code in the next sprint and filling out the database.
