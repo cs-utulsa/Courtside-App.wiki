@@ -23,6 +23,8 @@ The second main feature would be customized stat dashboards. Users will be able 
   - We will scrape the data from the website with Python and the BeautifulSoup web scraping package
 
 ## Product Backlog
+For this first sprint, we split the product backlog into a general table and specific user stories for the pages. There were several tasks that didn't have an associated story so we decided to separate the two. In the future, this will be consolidated into a single table containing user stories, priority, effort, and acceptance criteria for all the features we want to add.
+
 ### Backlog Table
 | Task | Priority | Expected Time | Acceptance Criteria | 
 | --- | --- | --- | --- |
