@@ -24,8 +24,8 @@ The second main feature would be customized stat dashboards. Users will be able 
 
 ## Product Backlog
 * Create UML Diagram (2 hours)
-* Create architecture diagram (2 hours)
-* Create user stories (3 hours)
+* Create database architecture diagram (2 hours)
+* Create user stories for each page (3 hours)
 * Scrape requisite information from Sports-Reference
   - Rosters from each team, including information about the players (1 hour)
   - The schedule for the upcoming season (2 hours)
