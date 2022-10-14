@@ -83,10 +83,10 @@ We will begin by brainstorming and cementing our ideas for what we want out of o
 | Splash/Select Teams Page | Peng/Kameron | 5 | Medium |
 
 ### Burndown Chart:
-![burndown_chart](https://user-images.githubusercontent.com/65633851/195761024-063c8578-ff3c-4c4a-ac2a-68e8bee37eb1.PNG | width=100)
+<img src="https://user-images.githubusercontent.com/65633851/195761024-063c8578-ff3c-4c4a-ac2a-68e8bee37eb1.PNG" alt="burndown" width="650" height="400">
 
 ## Sprint Assignment
-![Sports App Architecture](https://user-images.githubusercontent.com/65633851/195761130-64b7e45e-7808-4fd2-a00e-a34cf4802d0c.jpg | width=200)
+![app_architecture](https://user-images.githubusercontent.com/65633851/195761130-64b7e45e-7808-4fd2-a00e-a34cf4802d0c.jpg)
 
 ## Presentation
 https://docs.google.com/presentation/d/14vpZpe5kPpLF3RqpsXFYg7_W3mSXDhK_JorFTalK9Aw/edit?usp=sharing
