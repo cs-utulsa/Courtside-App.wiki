@@ -55,6 +55,8 @@ Our goal for the first spring is to create a general plan and lay the groundwork
 ### Sprint Goal:
 Create an architecture diagram that explains at a high level how the system is to be designed and how information flows in, out, and between the components
 
+![Base High Level Architecture VIew](Sports App Architecture.jpg)
+
 ### Sprint Plan: 
 We will begin by brainstorming and cementing in our ideas for what we want out of our app and how we want to implement these ideas. After we do this, we will begin on how we want to organize our ideas and architecture in order to satisfy the needs of all of our team.
 
