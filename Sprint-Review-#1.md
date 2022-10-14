@@ -82,6 +82,9 @@ We will begin by brainstorming and cementing our ideas for what we want out of o
 | Expo/React Environment | Benji | 5 | Medium |
 | Splash/Select Teams Page | Peng/Kameron | 5 | Medium |
 
+### Burndown Chart:
+![burndown_chart](https://user-images.githubusercontent.com/65633851/195761024-063c8578-ff3c-4c4a-ac2a-68e8bee37eb1.PNG)
+
 ## Sprint Assignment
 [Architecture Diagram](https://github.com/cs-utulsa/Sports-App/blob/main/Sports%20App%20Architecture.jpg)
 
