@@ -1,6 +1,6 @@
 ## Product Vision
 ### Overall Vision:
- Existing sports apps are either only for specific leagues or contain a lack of customization features for users. The vision of the Sports App is to create a cross-functional application that allows a user to track their favorite teams and players across many different sports. The app would be available on both iPhone/Apple products and android. The main goal of the app would be to allow users to track specific teams and players and show customized schedules which highlight each user's content preferences. The schedules could be customized by users to show specific sports, teams, or players at the top.
+ Existing sports apps are either only for specific leagues or contain a lack of customization features for users. The vision of the Sports App is to create a cross-functional application that allows a user to track their favorite teams and players across many different sports. The app would be available on both iPhone/Apple products and Android. The main goal of the app would be to allow users to track specific teams and players and show customized schedules which highlight each user's content preferences. The schedules could be customized by users to show specific sports, teams, or players at the top.
 
 The second main feature would be customized stat dashboards. Users will be able to select specific stats for each sport, and the app will display a dashboard containing the preferred information. The final product will include dashboards from all major American sports, showing specified leaderboards for each respective league. Users will also be able to see stats specific to individual teams and players by selecting them on the navigation page. The central goal is creating a fully-customized fan experience that allows users to prioritize the players, teams, and stats most meaningful to them.
 
@@ -14,7 +14,7 @@ The second main feature would be customized stat dashboards. Users will be able 
   - This software provides the ability to compile to both iOS and Android devices, helping to simplify the process and scalability to different platforms
 * Backend:
   - A SQL database will be created that stores user-specific information
-  - The database will contain the content preferences of users, including which teams/players they follow, and the stats they want included in the stat leaders dashboard
+  - The database will contain the content preferences of users, including which teams/players they follow, and the stats they want to be included in the stat leaders dashboard
   - We will create an API using the Flask python package so the app can access the collected data
   - Flask provides functionality to query the database with SQL and pull information from the flat files
 * Data Collection:
@@ -49,13 +49,11 @@ The second main feature would be customized stat dashboards. Users will be able 
   - Verify leaderboards and dashboard (2 hours)
 
 ## Sprint Goals and Backlog
-### Goal
+### Sprint Goal
 Our goal for the first spring is to create a general plan and lay the groundwork for a functional app. We will create a well-detailed architecture that includes the services/software we plan to use and the interaction between the frontend, backend, and databases. This will also include a basic app design, framework for the user database, and a basic idea of how the software will function. This will provide us a good starting point for writing code in the next sprint and filling out the database. The architecture diagram will explain at a high level how the system is to be designed and how information flows in, out, and between the components.
 
-[Architecture Diagram](https://github.com/cs-utulsa/Sports-App/blob/main/Sports%20App%20Architecture.jpg)
-
 ### Sprint Plan: 
-We will begin by brainstorming and cementing in our ideas for what we want out of our app and how we want to implement these ideas. After we do this, we will begin on how we want to organize our ideas and architecture in order to satisfy the needs of all of our team.
+We will begin by brainstorming and cementing our ideas for what we want out of our app and how we want to implement these ideas. After we do this, we will begin on how we want to organize our ideas and architecture in order to satisfy the needs of all of our team.
 
 ### Sprint Backlog: 
 * Brainstorm ideas for architecture of Application — 15-30 minutes
@@ -64,6 +62,9 @@ We will begin by brainstorming and cementing in our ideas for what we want out o
 * Create Figma of Application — 15-30 minutes
 * Create Presentation for Architecture of Application — 30-45 minutes
 * Create first Sprint Update Wiki for future sprint updates to be easier - 45-60 minutes
+
+## Sprint Assignment
+[Architecture Diagram](https://github.com/cs-utulsa/Sports-App/blob/main/Sports%20App%20Architecture.jpg)
 
 ## Presentation
 https://docs.google.com/presentation/d/14vpZpe5kPpLF3RqpsXFYg7_W3mSXDhK_JorFTalK9Aw/edit?usp=sharing
