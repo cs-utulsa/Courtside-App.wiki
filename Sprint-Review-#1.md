@@ -88,6 +88,7 @@ We will begin by brainstorming and cementing our ideas for what we want out of o
 <img src="https://user-images.githubusercontent.com/65633851/195761024-063c8578-ff3c-4c4a-ac2a-68e8bee37eb1.PNG" alt="burndown" width="650" height="400">
 
 ## Sprint Assignment
+### Architecture Diagram:
 ![app_architecture](https://user-images.githubusercontent.com/65633851/195761130-64b7e45e-7808-4fd2-a00e-a34cf4802d0c.jpg)
 
 ## Presentation
