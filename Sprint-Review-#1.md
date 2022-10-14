@@ -51,7 +51,6 @@ The second main feature would be customized stat dashboards. Users will be able 
 ## Sprint Goals and Backlog
 Our goal for the first spring is to create a general plan and lay the groundwork for a functional app. We will create a well-detailed architecture that includes the services/software we plan to use and the interaction between the frontend, backend, and databases. This will also include a basic app design, framework for the user database, and a basic idea of how the software will function. This will provide us a good starting point for writing code in the next sprint and filling out the database.
 
-## Sprint Assignment
 ### Sprint Goal:
 Create an architecture diagram that explains at a high level how the system is to be designed and how information flows in, out, and between the components
 
