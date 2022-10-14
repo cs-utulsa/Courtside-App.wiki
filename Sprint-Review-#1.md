@@ -23,30 +23,44 @@ The second main feature would be customized stat dashboards. Users will be able 
   - We will scrape the data from the website with Python and the BeautifulSoup web scraping package
 
 ## Product Backlog
-* Create UML Diagram (2 hours)
-* Create database architecture diagram (2 hours)
-* Create user stories for each page (3 hours)
-* Scrape requisite information from Sports-Reference
-  - Rosters from each team, including information about the players (1 hour)
-  - The schedule for the upcoming season (2 hours)
-  - Current leaderboards for all statistics (2 hours)
-  - The injured list for each team (1 hour)
-* Write backend API 
-  - Create Flask functionality for all the required API services (5 hours)
-  - Write SQL queries to pull data from the database (5 hours)
-  - Access flat files and send information to frontend (3 hours)
-* Create database to store user information (~10 hours)
-  - Which teams each user is following
-  - The individual players they wish to track
-  - Which stats to include in their dashboard
-* Develop front-end display
-  - Pages for selecting teams/players (5 hours)
-  - Schedule page which highlights selected items (8 hours)
-  - Splash page for user leaderboard preferences (3 hours)
-  - Basic/customized dashboard for stats (10 hours)
-* Unit tests:
-  - Verify correct schedules (2 hours)
-  - Verify leaderboards and dashboard (2 hours)
+### Backlog Table
+| Task | Priority | Expected Time | Acceptance Criteria | 
+| --- | --- | --- | --- |
+| Create Figma Wireframe | High | 5 hours | Figma depicts all pages wanted for the MVP |
+| Create Architecture Diagram | High | 2 Hours | Diagram which depicts interactions among architecture components |
+| Create UML Diagram | High | 2 hours | Diagram which depicts interactions among architecture components |
+| User Database EER Model | High | 2 hours | EER model which depicts user database |
+| Scrape data from sports-reference | High | 3 hours | Store flat files for team rosters, season schedule, stat leaderboards, and current injured list |
+| Create User Database | High | 5 hours | Database stores information for each user regarding which teams/players they follow and which stats are selected for their dashboard |
+| Write Flask API | High | 8 hours | Flask API capable of querying user database with SQL and flat files with pandas and sending json data to frontend |
+| Create React/Expo Environment | Medium | 5 hours | Set up development environment so we can begin creating pages |
+| Splash & Select Team Pages | Medium | 5 hours | Page fulfills criteria for user story |
+| Follow Players Page | Medium | 5 hours | Page fulfills criteria for user story |
+| Schedule Page | Medium | 10 hours | Page fulfills criteria for user story |
+| Team Roster Pages | Medium | 5 hours | Page fulfills criteria for user story |
+| Stats Dashboard | Medium | 20 hours | Page fulfills criteria for user story |
+| Unit Testing | Low | 15 hours | Testing to verify schedules are correct and information on leaderboards |
+
+### User Stories
+As a user, I want to follow my favorite teams:
+* Begins with a splash screen and "get started" button which transitions into teams page. Allows user to select which teams to follow and contains logos for all 30 squads
+* Estimated Time: 5 hours
+
+As a user, I want to follow my favorite players:
+* After selecting favorite team, users can either enter a desired player's name or select a specific team and will be provided a list of player options. These players will be split up into the positions guards, forwards, and centers.
+* Estimated Time: 5 hours
+
+As a user, I want to view a schedule page which highlights my favorite teams/players competing on a given day:
+* The schedule page will contain a list of all games played on a specific day, with options to choose other days. The schedule will be ordered first by a user's favorite teams and second by their favorite players.
+* Estimated Time: 10 hours
+
+As a user, I want to search through team rosters and select more players to follow:
+* The teams page will include all league teams with a user's favorites listed on top. Each team logo links to a secondary page where the roster shows up, allowing users to click on the images and follow those players.
+* Estimated Time: 5 hours
+
+As a user, I want to construct a custom stats dashboard containing specific leaderboards:
+* Users will begin on the selection page for the first user. This page allows them to select which stats to follow that then appear on the dashboard.
+* Estimated Time: 20 hours 
 
 ## Sprint Goals and Backlog
 ### Sprint Goal
@@ -56,12 +70,17 @@ Our goal for the first spring is to create a general plan and lay the groundwork
 We will begin by brainstorming and cementing our ideas for what we want out of our app and how we want to implement these ideas. After we do this, we will begin on how we want to organize our ideas and architecture in order to satisfy the needs of all of our team.
 
 ### Sprint Backlog: 
-* Brainstorm ideas for architecture of Application — 15-30 minutes
-* Brainstorm how we will implement these ideas — 15-30 minutes
-* Organization and choosing roles for sprint — 15-30 minutes
-* Create Figma of Application — 15-30 minutes
-* Create Presentation for Architecture of Application — 30-45 minutes
-* Create first Sprint Update Wiki for future sprint updates to be easier - 45-60 minutes
+| Task | Assignee | Sprint Points | Priority | 
+| --- | --- | --- | --- |
+| Figma Wireframe | Rylee | 5 | High |
+| Architecture Diagram | Benji | 2 | High |
+| UML Diagram | Kameron/Steve | 2 | High |
+| Data Scraping | Rylee | 2 | High |
+| Burndown Chart | Steve | 2 | High |
+| User Database/Model | Jake | 7 | High |
+| Flask API | Rylee | 2 | High |
+| Expo/React Environment | Benji | 5 | Medium |
+| Splash/Select Teams Page | Peng/Kameron | 5 | Medium |
 
 ## Sprint Assignment
 [Architecture Diagram](https://github.com/cs-utulsa/Sports-App/blob/main/Sports%20App%20Architecture.jpg)
