@@ -10,3 +10,5 @@
 | Finish Setting Up Environment | Benji | 5 | High | 
 | Follow Players Page | Peng | 5 | Medium |
 | Schedule Page | Kameron | 5 | Medium |
+
+![EER Diagram](https://github.com/cs-utulsa/Sports-App/blob/main/EER%20Diagram.drawio.pdf)
