@@ -1,4 +1,4 @@
-### Welcome to the Sports-App wiki!
+### Welcome to the Courtside wiki!
 
 ### Table of Contents:
 * [Development Team](https://github.com/cs-utulsa/Sports-App/wiki/Development-Team)
