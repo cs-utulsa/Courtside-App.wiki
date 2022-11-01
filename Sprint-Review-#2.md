@@ -11,4 +11,6 @@
 | Follow Players Page | Peng | 5 | Medium |
 | Schedule Page | Kameron | 5 | Medium |
 
-[EER Diagram.drawio.pdf](https://github.com/cs-utulsa/Courtside-App/files/9912947/EER.Diagram.drawio.pdf)
+### EER Diagram:
+![image](https://user-images.githubusercontent.com/65633851/199308511-6bac720f-1107-435d-8fc6-6947915036b3.png)
+
