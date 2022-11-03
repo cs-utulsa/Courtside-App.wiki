@@ -39,9 +39,6 @@ Our plan is to build the base functionality for entering the app and the three m
 <img src="https://user-images.githubusercontent.com/65633851/199637284-d46920aa-38f9-4d1c-95b5-0ecf66c0fc26.png" alt="burndown" width="600" height="350">
 
 ## Sprint Assignment
-### Architecture Diagram:
-![app_architecture](https://user-images.githubusercontent.com/65633851/195761130-64b7e45e-7808-4fd2-a00e-a34cf4802d0c.jpg)
-
 ### UML Diagram:
 <img src="https://user-images.githubusercontent.com/65633851/199637373-6eec5b2d-33d2-41ef-b4c6-f3574c8c27f7.png" alt="burndown" width="600" height="450">
 
