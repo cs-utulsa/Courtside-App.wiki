@@ -36,14 +36,17 @@ Our plan is to build the base functionality for entering the app and the three m
 [Courtside Sprint 2 Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/4)
 
 ### Burndown Chart:
-
+<img src="https://user-images.githubusercontent.com/65633851/199637284-d46920aa-38f9-4d1c-95b5-0ecf66c0fc26.png" alt="burndown" width="600" height="350">
 
 ## Sprint Assignment
 ### Architecture Diagram:
 ![app_architecture](https://user-images.githubusercontent.com/65633851/195761130-64b7e45e-7808-4fd2-a00e-a34cf4802d0c.jpg)
 
+### UML Diagram:
+<img src="https://user-images.githubusercontent.com/65633851/199637373-6eec5b2d-33d2-41ef-b4c6-f3574c8c27f7.png" alt="burndown" width="600" height="450">
+
 ### EER Diagram:
-<img src="https://user-images.githubusercontent.com/65633851/199308511-6bac720f-1107-435d-8fc6-6947915036b3.png" alt="burndown" width="750" height="460">
+<img src="https://user-images.githubusercontent.com/65633851/199308511-6bac720f-1107-435d-8fc6-6947915036b3.png" alt="eer-diagram" width="750" height="460">
 
 ## Presentation
 [Sprint 2 Presentation - Courtside App](https://docs.google.com/presentation/d/1qXkPMD2aQLo293BeaBsBhHK0skGLBirQF62vRuFST-Q/edit?usp=sharing)
