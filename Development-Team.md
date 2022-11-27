@@ -3,5 +3,5 @@
 * Jake AuBuchon, Backend
 * Benji Reithmeier, Full Stack
 * Kameron Eaton, Frontend
-* Stephen Salah, Frontend/SCRUM
+* Stephen Salah, Product Manager
 * Peng Geng, Frontend
