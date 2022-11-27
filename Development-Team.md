@@ -1,6 +1,6 @@
 ## Team Members:
-* Rylee Buchert (CS), Full Stack
-* Jake AuBuchon (CS), Backend
+* Rylee Buchert, Backend
+* Jake AuBuchon, Backend
 * Benji Reithmeier, Full Stack
 * Kameron Eaton, Frontend
 * Stephen Salah, Frontend/SCRUM
