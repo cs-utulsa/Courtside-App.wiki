@@ -1,4 +1,4 @@
-### Colors
+### Colors:
 * Primary: #374151
 * Secondary: #FFBE79
 
