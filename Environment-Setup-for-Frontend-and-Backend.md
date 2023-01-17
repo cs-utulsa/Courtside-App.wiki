@@ -13,6 +13,7 @@ NPM is a package manager for Node.js, which allows us to download Javascript pac
 The easiest way to get Node and NPM on your computer is through NVM (Node Version Manager).
 
 For Windows: [Link](https://github.com/coreybutler/nvm-windows)
+
 For Mac or Linux: [Link](https://github.com/nvm-sh/nvm)
 
 Through the installer/github documentation, you should be able to get a working instance of node and npm on your computer.
