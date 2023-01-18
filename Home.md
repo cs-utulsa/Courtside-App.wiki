@@ -7,5 +7,6 @@
 * [Expo Environment Setup](https://github.com/cs-utulsa/Courtside-App/wiki/Environment-Setup-for-Frontend-and-Backend)
 * [Learn Frontend](https://github.com/cs-utulsa/Courtside-App/wiki/Resources-to-Learn-Frontend)
 * [Folder Guide](https://github.com/cs-utulsa/Courtside-App/wiki/What-the-Project-Folders-Means)
-* [Sprint Review #1](https://github.com/cs-utulsa/Sports-App/wiki/Sprint-Review-%231)
-* [Sprint Review #2](https://github.com/cs-utulsa/Sports-App/wiki/Sprint-Review-%232)
+* [Sprint #1 Review](https://github.com/cs-utulsa/Sports-App/wiki/Sprint-Review-%231)
+* [Sprint #2 Review](https://github.com/cs-utulsa/Sports-App/wiki/Sprint-Review-%232)
+* [Sprint #4 Review](https://github.com/cs-utulsa/Courtside-App/wiki/Sprint-Review-%234)
