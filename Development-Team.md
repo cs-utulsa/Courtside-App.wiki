@@ -5,3 +5,4 @@
 * Kameron Eaton, Frontend
 * Stephen Salah, Product Manager
 * Peng Geng, Frontend
+* RJ Phillips, Frontend
