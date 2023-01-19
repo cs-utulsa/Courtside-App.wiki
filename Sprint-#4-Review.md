@@ -30,15 +30,13 @@ Stake Holder Requests
 As a user I would like to be able to have complete login functionality.
 
 	Acceptance criteria:
-
-`For first time users there should be an option to create an account, or if the first time user has an account, simply login. 
+For first time users there should be an option to create an account, or if the first time user has an account, simply login. 
 The user should be able to allow someone else to view their account from the same device, i.e. having the first user logout and the second user login to the system.'
 
 
 	As a user I would like to set and store preferences about my favorite teams and/or players.
 
 	Acceptance Criteria:
-
 'The user is able to initially set user preferences through some initialization process when the user first logins into the system.
 The user should be able to easily and reliably be able to change these settings at various times'
 
