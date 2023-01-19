@@ -18,6 +18,17 @@ For Mac or Linux: [Link](https://github.com/nvm-sh/nvm)
 
 Through the installer/github documentation, you should be able to get a working instance of node and npm on your computer.
 
+## Installing Node and NPM on Your Machine
+
+1. Open up the command line on your computer (or Windows powershell or Git Bash, whatever you like).
+
+2. Run the command `nvm version` and make sure you get the version number back and not an error.
+
+3. RUn the command `nvm install 18.3.0` to install the version of node and npm for this project.
+
+4. Run the command `nvm use 18.3.0` to activate the npm/node installation on your machine.
+
+
 # Git 
 
 Git is version management and allows you to pull projects from Github and save changes back to Github so that the project stays up to date.
