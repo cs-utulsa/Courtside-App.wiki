@@ -25,24 +25,8 @@ A user would be able to add tracking for stat leaderboards, favorite teams, and 
 [Courtside Product Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/1)
 
 ## Sprint Goals and Backlog
-### Sprint Goal
-Stake Holder Requests 
-
-As a user I would like to be able to have complete login functionality.
-
-	Acceptance criteria:
-For first time users there should be an option to create an account, or if the first time user has an account, simply login. 
-The user should be able to allow someone else to view their account from the same device, i.e. having the first user logout and the second user login to the system.'
-
-
-	As a user I would like to set and store preferences about my favorite teams and/or players.
-
-	Acceptance Criteria:
-'The user is able to initially set user preferences through some initialization process when the user first logins into the system.
-The user should be able to easily and reliably be able to change these settings at various times.
-
 ### Sprint Plan: 
-The main goal of this sprint was to find a new data source and continue building out the core pages of the app. Our old data source put limits on the amount we could scrape, which prevented us from collecting a large amount of relevant data. Finding a new source will ensure we can regularly collect data and update the app accordingly. Moreover, we want to continue building out the main pages of the app that we designed last semester and make sure no bugs persist in our codebase. 
+The main goal of this sprint was to find a new data source, incorporate feedback from the showcase, and continue building out the core pages of the app. Our old data source put limits on the amount we could scrape, which prevented us from collecting a large amount of relevant data. Finding a new source will ensure we can regularly collect data and update the app accordingly. Moreover, we want to continue building out the main pages of the app that we designed last semester and make sure no bugs persist in our codebase.
 
 ### Sprint Backlog: 
 [Courtside Sprint #4 Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/10)
@@ -51,7 +35,16 @@ The main goal of this sprint was to find a new data source and continue building
 
 
 ## Sprint Assignment
+As a user I would like to be able to have complete login functionality.
 
+Acceptance criteria:
+For first time users there should be an option to create an account, or if the first time user has an account, simply login. 
+The user should be able to allow someone else to view their account from the same device, i.e. having the first user logout and the second user login to the system.'
+
+As a user I would like to set and store preferences about my favorite teams and/or players.
+Acceptance Criteria:
+'The user is able to initially set user preferences through some initialization process when the user first logins into the system.
+The user should be able to easily and reliably be able to change these settings at various times.
 
 ## Presentation
 
