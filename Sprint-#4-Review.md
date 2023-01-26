@@ -47,7 +47,6 @@ Acceptance Criteria:
 The user should be able to easily and reliably be able to change these settings at various times.
 
 ## Open House Review
-### Numerical Results
 Our reviewers gave an average rating of 4.75/5 score for both the layout of the app and the control over displayed stats. In the written responses and general feedback, our reviewers said that they would want to be able to filter stats by players; also, reviewers stated wanting to see Football, Soccer, Hockey, and Table Tennis added in the future. The survey results led us to add functionality to follow specific players and teams over this past sprint. Additionally, we are aiming to work on modularization to allow for multiple sports as well as cleaning up the interface to increase appeal for control of stats and overall layout.
 
 ## Presentation
