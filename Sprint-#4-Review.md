@@ -32,7 +32,7 @@ The main goal of this sprint was to find a new data source, incorporate feedback
 [Courtside Sprint #4 Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/10)
 
 ### Burndown Chart:
-
+<img src="https://user-images.githubusercontent.com/65633851/214927866-85d62848-c283-4b91-a97b-4246e8f6058b.png" alt="burndown" width="600" height="350">
 
 ## Sprint Assignment
 ### Open House Review
