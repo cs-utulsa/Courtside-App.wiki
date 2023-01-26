@@ -35,19 +35,27 @@ The main goal of this sprint was to find a new data source, incorporate feedback
 
 
 ## Sprint Assignment
-As a user I would like to be able to have complete login functionality.
-
-Acceptance criteria:
-For first time users there should be an option to create an account, or if the first time user has an account, simply login. 
-The user should be able to allow someone else to view their account from the same device, i.e. having the first user logout and the second user login to the system.'
-
-As a user I would like to set and store preferences about my favorite teams and/or players.
-Acceptance Criteria:
-'The user is able to initially set user preferences through some initialization process when the user first logins into the system.
-The user should be able to easily and reliably be able to change these settings at various times.
-
-## Open House Review
+### Open House Review
 Our reviewers gave an average rating of 4.75/5 score for both the layout of the app and the control over displayed stats. In the written responses and general feedback, our reviewers said that they would want to be able to filter stats by players; also, reviewers stated wanting to see Football, Soccer, Hockey, and Table Tennis added in the future. The survey results led us to add functionality to follow specific players and teams over this past sprint. Additionally, we are aiming to work on modularization to allow for multiple sports as well as cleaning up the interface to increase appeal for control of stats and overall layout.
+
+### SWOT Analysis
+#### Strengths:
+* The potential market for our application is going to be mainly Sports fans and more specifically fantasy sports league players as well as individuals who sports bet in states where this is legal.
+* Our unique selling point is that we want our users to experience as much customization as possible by tailoring the app to their own individual desires. 
+* Our team has a very broad set of skills that we utilize to our advantage such as having multiple different backgrounds and experiences, as well as all having great technical skills in separate areas. 
+
+#### Weakness:
+* Our team throughout this sprint has been very optimistic with our new features coming out, meaning that currently we have a couple of separate features in the works such as 3 new pages we are currently working on.
+* We are working with huge amounts of data on the backend using MongoDB for our data storage which could always have errors at anytime due to the sheer size of our data we are collecting.
+* I do not think that our team is specifically lacking any skills, but I guess RJ and Steve are learning React Native to make new pages on the Frontend which is technically a skill that they lack at the moment.
+
+#### Opportunities:
+* Some other markets that our team could reach would be just casual sports fans that just want to keep up with their favorite players. This app will be very difficult to reach markets outside of our main target market. 
+* Recently, there has been a huge trend in sports betting which benefits our application in a huge way. 
+
+#### Threats:
+* Courtside has many very profitable competitors that have made sports application, such as ESPN, fanduel, draftkings, etc.
+* An obstacle in the coming future that our team must think about, is if we need copyrights for certain statistics, facts, pictures, etc. At the moment it is not too important, but as we move closer to completing our project, we may need to start thinking about this.
 
 ## Presentation
 [Sprint #4 Presentation](https://docs.google.com/presentation/d/15YpZXnfOzP3xmTWcvW06JG3_qbo5yURt_8_atZleB00/edit?usp=sharing)
