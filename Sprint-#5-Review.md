@@ -45,5 +45,12 @@ We had several goals for this sprint: develop and deploy an ML model to predict 
   - For the API, we developed several tests to ensure all endpoints function correctly and return the correct data types. 
   - We also wrote error-detection tests to ensure the API returns a '400' code when incorrect endpoints are called.
 
+Here are a couple examples of tests in react and python:
+
+![image](https://user-images.githubusercontent.com/65633851/219506056-16ac476f-ef5e-4ca3-b55e-3e0219a49c5a.png)
+
+![image](https://user-images.githubusercontent.com/65633851/219506157-42611406-5f99-42f6-b708-853e477e9bbb.png)
+
+
 ## Presentation
 [Sprint #5 Presentation](https://docs.google.com/presentation/d/1g9miN27hhKU0odjPjwdZdkzc6EzewsVqKtPC-cocISQ/edit?usp=sharing)
