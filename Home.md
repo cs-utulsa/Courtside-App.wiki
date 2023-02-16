@@ -10,3 +10,4 @@
 * [Sprint #1 Review](https://github.com/cs-utulsa/Courtside-App/wiki/Sprint-%231-Review)
 * [Sprint #2 Review](https://github.com/cs-utulsa/Courtside-App/wiki/Sprint-%232-Review)
 * [Sprint #4 Review](https://github.com/cs-utulsa/Courtside-App/wiki/Sprint-%234-Review)
+* [Sprint #5 Review](https://github.com/cs-utulsa/Courtside-App/wiki/Sprint-%235-Review)
