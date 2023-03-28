@@ -21,6 +21,7 @@ A user would be able to add tracking for stat leaderboards, favorite teams, and 
 * Data Collection:
   - The majority of sports-specific stats will be collected from the NBA-API python package
   - Some additional player information was scraped from NBA.com using Python and the BeautifulSoup web scraping package
+  - NHL data is collected through the public NHL-API
 
 ## Product Backlog
 [Courtside Product Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/1)
@@ -30,7 +31,7 @@ A user would be able to add tracking for stat leaderboards, favorite teams, and 
 
 
 ### Sprint Backlog: 
-[Courtside Sprint #5 Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/15)
+[Courtside Sprint #6 Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/15)
 
 ### Burndown Chart:
 <img src="https://user-images.githubusercontent.com/65633851/219502517-d38e6dd4-3164-40d5-9eb2-82d6393fd1af.png" alt="burndown" width="600" height="350">
@@ -47,8 +48,6 @@ Here are a couple examples of tests in react and python:
 
 ![image](https://user-images.githubusercontent.com/65633851/219506056-16ac476f-ef5e-4ca3-b55e-3e0219a49c5a.png)
 
-![image](https://user-images.githubusercontent.com/65633851/219506157-42611406-5f99-42f6-b708-853e477e9bbb.png)
-
 
 ## Presentation
-[Sprint #5 Presentation](https://docs.google.com/presentation/d/1nlAlvLbgB9wkhWImTyGP0mLPmHUT52uP2BD6V9MsU5o/edit?usp=sharing)
+[Sprint #6 Presentation](https://docs.google.com/presentation/d/1nlAlvLbgB9wkhWImTyGP0mLPmHUT52uP2BD6V9MsU5o/edit?usp=sharing)
