@@ -48,9 +48,9 @@ For this sprint, we want to prioritize building out themes on the frontend and f
 
 Here are a couple examples of tests in react and python:
 
-![nhl_unit](https://user-images.githubusercontent.com/65633851/228726481-23496421-9b6f-4c11-8607-7f3c7bf4739a.png)
-
 ![nba_integration](https://user-images.githubusercontent.com/65633851/228726484-76351f59-cc7a-4d6d-9fb2-0d4afacec670.png)
+
+![nhl_unit](https://user-images.githubusercontent.com/65633851/228726481-23496421-9b6f-4c11-8607-7f3c7bf4739a.png)
 
 ## Presentation
 [Sprint #6 Presentation](https://docs.google.com/presentation/d/1nlAlvLbgB9wkhWImTyGP0mLPmHUT52uP2BD6V9MsU5o/edit?usp=sharing)
