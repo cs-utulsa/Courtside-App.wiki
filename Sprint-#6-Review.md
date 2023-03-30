@@ -28,26 +28,29 @@ A user would be able to add tracking for stat leaderboards, favorite teams, and 
 
 ## Sprint Goals and Backlog
 ### Sprint Plan: 
-
+For this sprint, we want to prioritize building out themes on the frontend and finalizing NHL data collection for the backend. We want users to have lots of options for customizing the style of the app, so we plan on adding a dark mode and more options for picking colors. On the backend, we need to finish collecting NHL stats for the league schedule, team rosters, and player stats. We also plan to wrap the MongoDB in an API so the frontend of the application can communicate with our NHL databases.
 
 ### Sprint Backlog: 
 [Courtside Sprint #6 Backlog](https://github.com/orgs/cs-utulsa/projects/10/views/15)
 
 ### Burndown Chart:
-<img src="https://user-images.githubusercontent.com/65633851/219502517-d38e6dd4-3164-40d5-9eb2-82d6393fd1af.png" alt="burndown" width="600" height="350">
+<img src="https://user-images.githubusercontent.com/65633851/228726188-1bfb49b6-584e-4f01-a220-55e6bb6c741c.png" alt="burndown" width="600" height="350">
 
 ## Sprint Assignment
 ### Testing
 * Frontend:
-  - T
+  - Unit tests for different components throughout the app to ensure they look and function how they are intended to
+  - E.g., inputs, buttons, data pages, etc.
 
 * Backend:
-  - T
+  - Integration tests ensuring that API routes return correct data with proper types
+  - Test to make sure DB errors are handled gracefully
 
 Here are a couple examples of tests in react and python:
 
-![image](https://user-images.githubusercontent.com/65633851/219506056-16ac476f-ef5e-4ca3-b55e-3e0219a49c5a.png)
+![nhl_unit](https://user-images.githubusercontent.com/65633851/228726481-23496421-9b6f-4c11-8607-7f3c7bf4739a.png)
 
+![nba_integration](https://user-images.githubusercontent.com/65633851/228726484-76351f59-cc7a-4d6d-9fb2-0d4afacec670.png)
 
 ## Presentation
 [Sprint #6 Presentation](https://docs.google.com/presentation/d/1nlAlvLbgB9wkhWImTyGP0mLPmHUT52uP2BD6V9MsU5o/edit?usp=sharing)
